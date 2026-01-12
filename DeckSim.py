@@ -266,7 +266,7 @@ with open("snap_sim_results.csv", "w", newline="") as f:
                     CARDS.GRANDMASTER: 2,
                     CARDS.JUBILEE: 4,
                     CARDS.ABS_MAN: 4,
-                    CARDS.IRON_LAD: 4,   # if still present
+                    CARDS.IRON_LAD: 4,
                     CARDS.DRAGON_LORD: 5,
                     CARDS.IRON_MAN: 5,
                     CARDS.ODIN: 6,
@@ -332,7 +332,7 @@ with open("snap_sim_results.csv", "w", newline="") as f:
                         state.last_played = CARDS.GRANDMASTER
                         return True
 
-            # 5. Iron Lad (if still included)
+            # 5. Iron Lad
             if CARDS.IRON_LAD in state.hand:
                 for loc in empty_locs():
                     if can_play(CARDS.IRON_LAD, loc):
